@@ -1,0 +1,15 @@
+# ninja log v7
+12	213	8061858612255271	MyApp_autogen/timestamp	3b370a04461d648f
+12	213	8061858612255271	MyApp_autogen/mocs_compilation.cpp	3b370a04461d648f
+12	213	8061858612255271	C:/Users/patry/Desktop/ProjektyQT/build/MyApp_autogen/timestamp	3b370a04461d648f
+12	213	8061858612255271	C:/Users/patry/Desktop/ProjektyQT/build/MyApp_autogen/mocs_compilation.cpp	3b370a04461d648f
+218	279	8061858613374708	.rcc/qrc_qml.cpp	e98f37a5c09d8a73
+218	279	8061858613374708	C:/Users/patry/Desktop/ProjektyQT/build/.rcc/qrc_qml.cpp	e98f37a5c09d8a73
+279	335	8061858613474392	CMakeFiles/MyApp.dir/MyApp_autogen/mocs_compilation.cpp.o	58c0e4326b7f1d76
+298	362	8061858613663370	CMakeFiles/MyApp.dir/build/.rcc/qrc_qml.cpp.o	dc62d44b860a427a
+289	2235	8061858613565129	CMakeFiles/MyApp.dir/main.cpp.o	32616cfd5e06b4df
+2239	2372	8061858633074453	libMyApp_arm64-v8a.so	5ecb4bca5a3f8345
+2372	2476	8061858634399741	CMakeFiles/MyApp_prepare_apk_dir	a7a1eb59a907f3ed
+2372	2476	8061858634399741	C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp_prepare_apk_dir	a7a1eb59a907f3ed
+2476	12742	8061858635445914	CMakeFiles/MyApp_make_apk	3947da09be500672
+2476	12742	8061858635445914	C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp_make_apk	3947da09be500672

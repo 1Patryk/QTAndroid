@@ -1,0 +1,9 @@
+org.qtproject.example.MyApp-java-0 C:\Qt\6.5.3\android_arm64_v8a\src\android\java\res
+org.qtproject.example.MyApp-pngs-1 C:\Users\patry\Desktop\ProjektyQT\build\android-build\build\generated\res\pngs\debug
+org.qtproject.example.MyApp-resValues-2 C:\Users\patry\Desktop\ProjektyQT\build\android-build\build\generated\res\resValues\debug
+org.qtproject.example.MyApp-rs-3 C:\Users\patry\Desktop\ProjektyQT\build\android-build\build\generated\res\rs\debug
+org.qtproject.example.MyApp-mergeDebugResources-4 C:\Users\patry\Desktop\ProjektyQT\build\android-build\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+org.qtproject.example.MyApp-mergeDebugResources-5 C:\Users\patry\Desktop\ProjektyQT\build\android-build\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+org.qtproject.example.MyApp-merged_res-6 C:\Users\patry\Desktop\ProjektyQT\build\android-build\build\intermediates\merged_res\debug
+org.qtproject.example.MyApp-android-build-7 C:\Users\patry\Desktop\ProjektyQT\build\android-build\res
+org.qtproject.example.MyApp-debug-8 C:\Users\patry\Desktop\ProjektyQT\build\android-build\src\debug\res

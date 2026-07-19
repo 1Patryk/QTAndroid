@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "org.qtproject.example.MyApp-mergeDebugResources-4:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Qt\\6.5.3\\android_arm64_v8a\\src\\android\\java\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "85,193",
+                        "endColumns": "107,97",
+                        "endOffsets": "188,286"
+                    },
+                    "to": {
+                        "startLines": "27,30",
+                        "startColumns": "4,4",
+                        "startOffsets": "1180,1369",
+                        "endColumns": "107,97",
+                        "endOffsets": "1283,1462"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\patry\\Desktop\\ProjektyQT\\build\\android-build\\res\\values\\libs.xml",
+                    "from": {
+                        "startLines": "4,27,8,33,31,34,32",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "148,1098,203,1322,1225,1373,1274",
+                        "endLines": "6,29,25,33,31,34,32",
+                        "endColumns": "12,12,12,50,48,47,47",
+                        "endOffsets": "197,1219,1092,1368,1269,1416,1317"
+                    },
+                    "to": {
+                        "startLines": "2,5,8,26,28,29,31",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,109,235,1129,1288,1329,1467",
+                        "endLines": "4,7,25,26,28,29,31",
+                        "endColumns": "12,12,12,50,40,39,47",
+                        "endOffsets": "104,230,1124,1175,1324,1364,1510"
+                    }
+                }
+            ]
+        }
+    ]
+}

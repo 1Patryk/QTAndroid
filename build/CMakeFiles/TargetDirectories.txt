@@ -1,0 +1,13 @@
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/apk.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/aab.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/_qt_internal_apk_dependencies.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/apk_all.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/qt_internal_plugins.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp_prepare_apk_dir.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp_make_apk.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp_make_aab.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/edit_cache.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/rebuild_cache.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp_autogen_timestamp_deps.dir
+C:/Users/patry/Desktop/ProjektyQT/build/CMakeFiles/MyApp_autogen.dir

@@ -1,0 +1,123 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.qtproject.example.MyApp"
+4    android:installLocation="auto"
+5    android:versionCode="1"
+6    android:versionName="1.0" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="23"
+9-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml
+10        android:targetSdkVersion="31" />
+10-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml
+11
+12    <!-- Uprawnienia -->
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:9:5-66
+13-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:9:22-64
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:10:5-78
+14-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:10:22-76
+15
+16    <!-- Jeśli naprawdę potrzebujesz storage -->
+17    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+17-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:13:5-79
+17-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:13:22-77
+18    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+18-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:14:5-80
+18-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:14:22-78
+19
+20    <supports-screens
+20-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:16:5-20:38
+21        android:anyDensity="true"
+21-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:17:9-34
+22        android:largeScreens="true"
+22-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:18:9-36
+23        android:normalScreens="true"
+23-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:19:9-37
+24        android:smallScreens="true" />
+24-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:20:9-36
+25
+26    <application
+26-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:22:5-55:19
+27        android:name="org.qtproject.qt.android.bindings.QtApplication"
+27-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:23:9-71
+28        android:allowBackup="true"
+28-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:28:9-35
+29        android:debuggable="true"
+30        android:fullBackupOnly="false"
+30-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:29:9-39
+31        android:hardwareAccelerated="false"
+31-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:26:9-44
+32        android:icon="@mipmap/ic_launcher"
+32-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:25:9-43
+33        android:label="MyApp"
+33-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:24:9-30
+34        android:largeHeap="true"
+34-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:27:9-33
+35        android:requestLegacyExternalStorage="true" >
+35-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:30:9-52
+36
+37        <!-- MIUI HWUI crash fix -->
+38        <meta-data
+38-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:33:9-88
+39            android:name="android.graphics.rendering"
+39-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:33:20-61
+40            android:value="software" />
+40-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:33:62-86
+41        <meta-data
+41-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:34:9-87
+42            android:name="android.view.hwui.use_vulkan"
+42-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:34:20-63
+43            android:value="false" />
+43-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:34:64-85
+44        <meta-data
+44-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:35:9-83
+45            android:name="android.view.hwui.disable"
+45-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:35:20-60
+46            android:value="true" />
+46-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:35:61-81
+47
+48        <activity
+48-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:37:9-53:20
+49            android:name="org.qtproject.qt.android.bindings.MyQtActivity"
+49-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:38:13-74
+50            android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density"
+50-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:44:13-182
+51            android:exported="true"
+51-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:40:13-36
+52            android:hardwareAccelerated="false"
+52-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:41:13-48
+53            android:label="MyApp"
+53-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:39:13-34
+54            android:launchMode="singleTop"
+54-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:42:13-43
+55            android:screenOrientation="unspecified" >
+55-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:43:13-52
+56            <intent-filter>
+56-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:46:13-49:29
+57                <action android:name="android.intent.action.MAIN" />
+57-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:47:17-68
+57-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:47:25-66
+58
+59                <category android:name="android.intent.category.LAUNCHER" />
+59-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:48:17-76
+59-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:48:27-74
+60            </intent-filter>
+61
+62            <meta-data
+62-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:51:13-83
+63                android:name="android.app.lib_name"
+63-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:51:24-59
+64                android:value="MyApp" />
+64-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:51:60-81
+65            <meta-data
+65-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:52:13-79
+66                android:name="android.app.arguments"
+66-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:52:24-60
+67                android:value="" />
+67-->C:\Users\patry\Desktop\ProjektyQT\build\android-build\AndroidManifest.xml:52:61-77
+68        </activity>
+69    </application>
+70
+71</manifest>
